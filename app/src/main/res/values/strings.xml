@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أدوات</string>
+
+    <!-- Home-screen widgets (Arabic is the default app language) -->
+    <string name="widget_label_qr">أدوات: قارئ QR</string>
+    <string name="widget_label_scanner">أدوات: ماسح المستندات</string>
+    <string name="widget_label_converter">أدوات: محول الوحدات</string>
+    <string name="widget_label_compressor">أدوات: ضاغط الملفات</string>
+    <string name="widget_label_subscriptions">أدوات: الاشتراكات</string>
+    <string name="widget_label_expenses">أدوات: المصاريف</string>
+    <string name="widget_label_salary">أدوات: الراتب</string>
+    <string name="widget_label_prayer">أدوات: أوقات الصلاة</string>
+
+    <string name="widget_desc_qr">اختصار لفتح قارئ رموز QR والباركود</string>
+    <string name="widget_desc_scanner">اختصار لفتح ماسح المستندات</string>
+    <string name="widget_desc_converter">اختصار لفتح محول الوحدات</string>
+    <string name="widget_desc_compressor">اختصار لفتح ضاغط الملفات</string>
+    <string name="widget_desc_subscriptions">ملخص مصاريف الاشتراكات وأقرب تجديد</string>
+    <string name="widget_desc_expenses">مجموع مصاريف هذا الشهر واليوم</string>
+    <string name="widget_desc_salary">الأيام المتبقية للراتب والمبلغ المتبقي</string>
+    <string name="widget_desc_prayer">الصلاة القادمة والوقت المتبقي لها</string>
+</resources>

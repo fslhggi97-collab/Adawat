@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White checklist card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,27 L70,27 A11,11 0 0 1 81,38 L81,70 A11,11 0 0 1 70,81 L38,81 A11,11 0 0 1 27,70 L27,38 A11,11 0 0 1 38,27 Z" />
+    <!-- Teal bullet dots -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M41,42 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M41,54 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M41,66 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+    <!-- Amber highlight line -->
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M50,42 L68,42" />
+    <!-- Teal lines -->
+    <path
+        android:strokeColor="#0F766E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M50,54 L68,54" />
+    <path
+        android:strokeColor="#0F766E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M50,66 L68,66" />
+</vector>
