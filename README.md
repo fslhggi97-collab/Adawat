@@ -4,6 +4,19 @@
   <b>ثماني أدوات مفيدة في تطبيق أندرويد واحد — بدون إنترنت، بدون إعلانات، وبدون حسابات.</b>
 </p>
 
+<p align="center">
+  <a href="https://github.com/fslhggi97-collab/Adawat/releases/latest"><img src="https://img.shields.io/github/v/release/fslhggi97-collab/Adawat?label=release&color=0A0A0A" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-0A0A0A?logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/badge/Kotlin-2.0-0A0A0A?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-0A0A0A?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/No%20Internet%20Permission-offline-0A0A0A" alt="No internet permission">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0A0A0A" alt="MIT License"></a>
+</p>
+
+**Adawat** is an Arabic-first, fully offline Android toolkit that bundles **8 everyday tools** in one ad-free, account-free app: QR &amp; barcode scanner, document scanner with PDF export, subscription manager with renewal reminders, expense tracker, salary tracker with payday countdown, offline prayer times, unit converter, and file compressor (ZIP). Every tool ships with a home-screen widget (4 live info widgets + 4 shortcuts), plus light/dark/AMOLED black-and-white themes, selectable font size, and Arabic (RTL) / English UI. Built with Kotlin, Jetpack Compose and Material 3 — the APK requests **no INTERNET permission** and works 100% on-device.
+
+**Keywords:** Arabic Android app, offline toolkit, no ads, open source, F-Droid ready, QR barcode scanner, document scanner PDF, subscription tracker, expense tracker, salary tracker, prayer times, unit converter, file compressor, home screen widgets, Material You, RTL.
+
 ---
 
 ## ✨ المزايا
